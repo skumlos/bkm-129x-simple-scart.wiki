@@ -24,6 +24,8 @@ or
 
 https://www.tme.eu/dk/en/details/ps909l-22/standard-switches/canal-electronic/
 
+Adding something like https://www.tme.eu/dk/en/details/ap22909-gr/microswitches-tact/canal-electronic/ to the switch might be an idea.
+
 R29,R30 - 470 Ohm 0805 1% resistor
 
 https://www2.mouser.com/ProductDetail/Vishay-Dale/CRCW0805470RFKEA?qs=sGAEpiMZZMvdGkrng054txEw7b1YnvGul%252B9ldtgADos%3D
